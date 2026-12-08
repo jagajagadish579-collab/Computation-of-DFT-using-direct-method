@@ -10,35 +10,40 @@ clc;
 clear;
 close;
 
-// Input sequence
 xn = [1, 2, 3, 4, 4, 3, 2, 1];
 
 n1 = 0:1:length(xn)-1;
 
-// Plot input sequence
 subplot(2,2,1);
+
 plot2d3(n1, xn);
+
 xlabel("Time (n)");
+
 ylabel("Amplitude");
+
 title("Input Sequence");
+
 xgrid();
 
-// FFT calculation
 xk = fft(xn);
 
 k1 = 0:1:length(xk)-1;
 
-// Magnitude spectrum
 magnitude = abs(xk);
 
 subplot(2,2,2);
+
 plot2d3(k1, magnitude);
+
 xlabel("Frequency (k)");
-ylabel("Magnitude (Gain)");
+
+ylabel("Magnitude (Gainn);
+
 title("Magnitude Spectrum");
+
 xgrid();
 
-// Phase spectrum
 angle = atan(imag(xk), real(xk));
 
 subplot(2,2,3);
